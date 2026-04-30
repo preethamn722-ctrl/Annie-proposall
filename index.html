@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>For Anni ❤️</title>
+
+  <!-- Prevent cache -->
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ff6a88, #ff99ac);
+      color: white;
+      text-align: center;
+    }
+
+    .container {
+      margin-top: 100px;
+      padding: 20px;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 12px 25px;
+      font-size: 18px;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      background: white;
+      color: #ff4d6d;
+      font-weight: bold;
+    }
+
+    #noBtn {
+      position: absolute;
+    }
+
+    #message {
+      margin-top: 30px;
+      font-size: 24px;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- PASSWORD SCREEN -->
+<div id="passwordScreen" style="margin-top:150px;">
+  <h2>Enter Password ❤️</h2>
+  <input type="password" id="passwordInput" placeholder="Enter password">
+  <br><br>
+  <button onclick="checkPassword()">Enter</button>
+  <p id="error" style="color:red;"></p>
+</div>
+
+<!-- MAIN CONTENT -->
+<div id="mainContent" style="display:none;">
+  <div class="container">
+    <h1>Hey Anni ❤️</h1>
+
+    <p>
+      I didn’t plan this perfectly...  
+      but I know one thing for sure.  
+      Being with you feels right.  
+      Every moment with you just feels special.
+    </p>
+
+    <p style="margin-top:20px;">
+      So I just want to ask you something simple…
+    </p>
+
+    <h2>Will you be mine? 💍</h2>
+
+    <button onclick="yesClick()">Yes ❤️</button>
+    <button id="noBtn" onmouseover="moveNo()">No 😜</button>
+
+    <div id="message"></div>
+  </div>
+</div>
+
+<script>
+function checkPassword() {
+  let pass = document.getElementById("passwordInput").value;
+
+  if (pass === "Annie") {
+    document.getElementById("passwordScreen").style.display = "none";
+    document.getElementById("mainContent").style.display = "block";
+  } else {
+    document.getElementById("error").innerText = "Wrong password 😜";
+  }
+}
+
+function yesClick() {
+  document.getElementById("message").innerHTML =
+    "You just made me the happiest person alive ❤️🥹 <br><br><img src='https://media.giphy.com/media/MDJ9IbxxvDUQM/giphy.gif' width='200'>";
+}
+
+function moveNo() {
+  let btn = document.getElementById("noBtn");
+  btn.style.top = Math.random() * window.innerHeight + "px";
+  btn.style.left = Math.random() * window.innerWidth + "px";
+}
+</script>
+
+</body>
+</html>
